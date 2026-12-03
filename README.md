@@ -8,6 +8,8 @@ Website review mode does not claim eye-tracking. It captures landing pages in a 
 
 Visual grid review mode is a fast attention pre-check for static creatives. It ranks options inside one uploaded image grid using visual salience signals; it does not claim guaranteed post or ad performance.
 
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-tribev2_viralanalyser). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-tribev2_viralanalyser) and [X](https://x.com/AmirMushich).
+
 ## Credits and sources
 
 Application shell, interface, workflow layer, and practical editing wrapper:
